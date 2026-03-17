@@ -51,7 +51,7 @@ class TestLeafNode(unittest.TestCase):
         )
 
     def test_leaf_to_html_no_tag(self):
-        node = LeafNode(None, "Hello, world!")
+        node = LeafNode("", "Hello, world!")
         self.assertEqual(node.to_html(), "Hello, world!")
 
 
